@@ -1,0 +1,118 @@
+.process {
+  padding: var(--space-24) 0;
+  background: var(--bg-secondary);
+}
+
+.process__timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+@media (min-width: 768px) {
+  .process__timeline {
+    flex-direction: row;
+    gap: var(--space-8);
+  }
+}
+
+.process__line {
+  display: none;
+}
+
+.process__step {
+  display: flex;
+  gap: var(--space-6);
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .process__step {
+    flex: 1;
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+.process__step-marker {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .process__step-marker {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    margin-bottom: var(--space-6);
+  }
+}
+
+.process__step-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--emerald);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 0 0 4px var(--bg-secondary), 0 0 0 5px rgba(22, 199, 132, 0.3);
+}
+
+.process__step-connector {
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: var(--border);
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .process__step-connector {
+    width: 1px;
+    height: 40px;
+    margin-top: var(--space-4);
+    margin-left: 5.5px;
+  }
+}
+
+.process__step-content {
+  padding-top: var(--space-1);
+}
+
+@media (min-width: 768px) {
+  .process__step-content {
+    padding-top: 0;
+  }
+}
+
+.process__step-number {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--emerald);
+  opacity: 0.5;
+  margin-bottom: var(--space-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.process__step-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--space-2);
+}
+
+.process__step-description {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+@media (min-width: 768px) {
+  .process__step {
+    padding-right: var(--space-4);
+  }
+}

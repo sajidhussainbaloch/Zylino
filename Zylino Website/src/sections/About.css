@@ -1,0 +1,55 @@
+.about {
+  padding: var(--space-24) 0;
+  background: var(--bg-secondary);
+}
+
+.about__layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .about__layout {
+    flex-direction: row;
+    gap: var(--space-16);
+    align-items: flex-start;
+  }
+
+  .about__layout .section-heading {
+    flex: 0 0 40%;
+    margin-bottom: 0;
+  }
+}
+
+.about__content {
+  max-width: 560px;
+}
+
+.about__text {
+  font-size: clamp(1rem, 1.3vw, 1.0625rem);
+  color: var(--text-secondary);
+  line-height: 1.75;
+  margin-bottom: var(--space-6);
+}
+
+.about__text:last-of-type {
+  margin-bottom: var(--space-8);
+}
+
+.about__contact-link {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border);
+}
+
+.about__email {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--emerald);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.about__email:hover {
+  color: var(--emerald-bright);
+}

@@ -1,0 +1,235 @@
+Yes. You’ve already completed three important brand decisions:
+
+✅ Name: Zylino
+✅ Domain: zylino.dev
+✅ Brand colors: Black + Emerald
+✅ Logo: currently being built
+✅ Website: currently being built
+
+Now you need to build the business infrastructure around the brand, not just the visual side.
+
+What you still need
+
+1. Professional email
+
+Eventually:
+
+hello@zylino.dev
+contact@zylino.dev
+projects@zylino.dev
+
+For now, your Gmail can be used while you're setting everything up.
+
+2. Portfolio
+
+Your website should contain:
+
+Globalinix — real client project
+3–5 concept projects
+screenshots
+live demos
+technologies
+short case studies
+
+This is extremely important because you currently have only one real client project.
+
+3. Social profiles
+
+Reserve the Zylino name everywhere you realistically can:
+
+Instagram
+LinkedIn
+Facebook
+X
+YouTube
+GitHub
+TikTok, if you intend to use it
+
+Use the same logo, name, colors, and description.
+
+4. GitHub
+
+Create a proper Zylino organization/profile.
+
+Your repositories should look professional rather than like random experiments.
+
+Example:
+
+zylino-website
+restaurant-concept
+realestate-demo
+saas-dashboard-demo
+
+5. Client intake system
+
+When somebody contacts you, you need a way to collect:
+
+Name
+Company
+Website
+What they need
+Project type
+Requirements
+Deadline
+Budget (optional initially)
+
+You can make a simple form on your site.
+
+6. Proposal/quotation system
+
+You need a professional way to say:
+
+Here is what I'll build, what is included, timeline, revisions, payment terms, and what isn't included.
+
+Don't improvise this for every client.
+
+7. Contract
+
+For international clients, have a basic service agreement covering:
+
+project scope
+payment
+revisions
+ownership
+delivery
+cancellations
+maintenance
+responsibilities
+
+Because you're 17, make sure any contract/payment arrangement you use is legally appropriate for your situation and jurisdiction.
+
+8. Payment method
+
+Don't make this your website's centerpiece yet.
+
+Get a legitimate payment setup that you're actually eligible to operate.
+
+For future SaaS/digital products, you've already identified Paddle as something worth investigating.
+
+For client services, you can initially use whatever compliant method works for your situation.
+
+9. Analytics
+
+Add something like:
+
+Google Analytics
+Vercel Analytics
+or another privacy-conscious analytics option
+
+You want to know whether people actually visit your website.
+
+10. SEO
+
+At minimum:
+
+title
+description
+favicon
+Open Graph image
+sitemap
+robots.txt
+proper headings
+Google Search Console
+
+You want someone searching for your brand to find you.
+
+The part most important for making money
+
+Your infrastructure isn't the business.
+
+Client acquisition is the business.
+
+Once Zylino is ready, create a system for finding prospects.
+
+For example:
+
+Every day
+
+10 businesses researched
+
+Find businesses whose websites are:
+
+outdated
+slow
+not mobile-friendly
+ugly
+missing a website
+missing booking/contact functionality
+badly designed
+
+Then record them.
+
+You can eventually build a list like:
+
+Business	Country	Website	Problem	Contact	Status
+
+That becomes your sales pipeline.
+
+Then build your content system
+
+Don't just post:
+
+“Zylino is live 🚀”
+
+Post things that demonstrate ability.
+
+For example:
+
+“I redesigned this restaurant website in 6 hours.”
+
+Show the process.
+
+Or:
+
+“3 things wrong with this business website.”
+
+Then show how you'd fix them.
+
+Or:
+
+“Here's how I built a complete booking system.”
+
+Now your social accounts become proof of expertise.
+
+And finally: your brand assets
+
+You'll want:
+
+Logo
+Logo icon
+Favicon
+Dark logo
+Light logo
+Social profile image
+OG image
+Brand font(s)
+Color palette
+Email signature
+Invoice template
+Proposal template
+Contract template
+
+You don't need all of these before launching, but they're the pieces that gradually make Zylino feel like a real company.
+
+Your current priority order
+
+I'd do it in this exact order:
+
+1. Logo
+2. Zylino website
+3. Globalinix case study
+4. 3–5 demo projects
+5. Professional email
+6. GitHub + social accounts
+7. Contact form
+8. Proposal + contract system
+9. Payment setup
+10. Start prospecting
+
+And don't wait until everything is perfect.
+
+Once logo + website + one strong case study + contact method are ready, you're already capable of starting outreach.
+
+Your next big milestone isn't another piece of branding.
+
+It's getting Zylino's first customer.
